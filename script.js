@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const y=document.querySelector('[data-year]');if(y)y.textContent=new Date().getFullYear();document.querySelectorAll('[data-demo-alert]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();alert('This is a front-end demo for Listedin.ae. Next step: connect these pages to a live backend, search database, and CMS.');}));});
